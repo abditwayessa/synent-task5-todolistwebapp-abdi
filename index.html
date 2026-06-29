@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task Ledger</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="ledger">
+        <div class="ledger-head">
+            <div class="eyebrow"><span>Task Ledger</span><span id="today"></span></div>
+            <h1>Today's entries</h1>
+            <p class="subtitle">Add a line, check it off when it's done.</p>
+        </div>
+
+        <form class="composer" id="composer">
+            <input type="text" id="taskInput" placeholder="Write a new task…" maxlength="140" autocomplete="off">
+            <button type="submit" class="add-btn">Add</button>
+        </form>
+
+        <ul class="entries" id="entries"></ul>
+        <div class="empty-state" id="emptyState" hidden>
+            <p>Your ledger is empty. Add the first line above.</p>
+        </div>
+
+        <div class="ledger-foot">
+            <span id="counter">0 entries</span>
+            <button class="clear-btn" id="clearDone">Clear completed</button>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
